@@ -47,8 +47,6 @@ See [SIGNING.md](SIGNING.md) for exactly what is checked, and what is not.
 |--|--|
 | Homepage | [drm3.network](https://drm3.network) |
 | Products | [drm3.network/products](https://drm3.network/products) |
-| NFT Passes | [drm3.xyz](https://drm3.xyz) |
-| Claim Pass | [drm3.network/claim](https://drm3.network/claim) |
 | Status | [status.drm3.network](https://status.drm3.network) |
 
 ---

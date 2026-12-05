@@ -141,35 +141,15 @@ Every transaction on Base requires a small amount of ETH for gas fees. You'll ne
 
 ## 6. Claim Your Pistachio Pass
 
-The Pistachio Pass is a free NFT that gives you 20 MOR of staking capacity. You must claim it before you can open inference sessions.
+The Pistachio Pass is a free NFT that gives you 20 MOR of staking capacity. Pistachio needs it in its wallet before you can open inference sessions.
 
-### Claim via web
-
-1. Go to [drm3.network/claim](https://drm3.network/claim)
-2. Connect the same wallet you configured in Pistachio
-3. Claim your free Starter pass (costs ~$0.01 in gas)
-
-### Claim via CLI
+DRM3 no longer offers passes (since 2026-12-05), and there is no claim page. A wallet that holds one keeps it. Pistachio claims the free Starter pass itself, from the wallet you configured:
 
 ```bash
 pistachio claim-pass
 ```
 
-Follow the prompts. Requires ETH on Base for gas.
-
-### Upgrade passes
-
-NFT passes are additive - each one increases your max stake capacity:
-
-| Pass | Adds | Total Capacity | Cost |
-|------|------|----------------|------|
-| Starter (free) | - | 20 MOR | Free (claim required) |
-| Bronze | +200 | 220 MOR | 5 MOR |
-| Silver | +1,000 | 1,020 MOR | 20 MOR |
-| Gold | +5,000 | 5,020 MOR | 80 MOR |
-| Diamond | +20,000 | 20,020 MOR | 250 MOR |
-
-Bigger stake = longer sessions = less ETH gas over time.
+Follow the prompts. It needs ETH on Base for gas. The dashboard's setup screen does the same.
 
 ---
 
@@ -272,7 +252,7 @@ Run `pistachio config set private-key` and enter your wallet key. Or set `PISTAC
 
 ### "No Pistachio Pass found"
 
-You need to claim your free pass first. Go to [drm3.network/claim](https://drm3.network/claim) or run `pistachio claim-pass`.
+Claim the free Starter pass first: run `pistachio claim-pass` with the wallet Pistachio is configured with.
 
 ### "Insufficient MOR balance"
 
@@ -351,8 +331,6 @@ Visit [status.drm3.network](https://status.drm3.network) to check if the network
 | | |
 |--|--|
 | Download | [github.com/drm3labs/drm3-releases](https://github.com/drm3labs/drm3-releases/releases) |
-| Claim Pass | [drm3.network/claim](https://drm3.network/claim) |
-| NFT Marketplace | [nft.drm3.xyz](https://nft.drm3.xyz) |
 | Network Status | [status.drm3.network](https://status.drm3.network) |
 | Block Explorer | [cashew.explorer.drm3.network](https://cashew.explorer.drm3.network) |
 | Homepage | [drm3.network](https://drm3.network) |

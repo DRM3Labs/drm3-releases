@@ -58,7 +58,7 @@ Every release binary ships with a SHA256 checksum file beside it. The install sc
 
 ## Capacity & passes
 
-Claim your free **Starter** pass for 20 MOR stake capacity. NFT passes add more - see [drm3.xyz](https://drm3.xyz).
+Pistachio needs a DRM3 Pass in its wallet to stake. The free **Starter** pass gives 20 MOR of stake capacity. DRM3 no longer offers passes (since 2026-12-05). A wallet that holds one keeps it. Pistachio claims the free Starter pass itself with `pistachio claim-pass` (or its setup screen); you pay only Base gas.
 
 Contract: [`0x3a29929e97DF8a2EB515e6a35da5f019c91ECA43`](https://basescan.org/address/0x3a29929e97DF8a2EB515e6a35da5f019c91ECA43) on Base.
 

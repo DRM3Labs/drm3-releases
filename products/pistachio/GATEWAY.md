@@ -121,7 +121,7 @@ gcloud run deploy pistachio \
 
 ### 6. Claim a DRM3 Pass
 
-Your gateway wallet needs a DRM3 Pass NFT to stake sessions. On first visit, the dashboard will prompt you to claim one (free, costs ~$0.01 gas). Or claim via CLI:
+Your gateway wallet needs a DRM3 Pass NFT to stake sessions. DRM3 no longer offers passes (since 2026-12-05). On first visit, the dashboard prompts you to claim the free Starter pass from the contract (Base gas only). Or claim via CLI:
 
 ```bash
 pistachio claim-pass
@@ -182,19 +182,9 @@ To use a custom domain and block the `.fly.dev` URL:
 
 For additional browser protection, put Cloudflare Access or oauth2-proxy in front. API keys bypass edge auth for machine clients.
 
-## Capacity Tiers
+## Capacity
 
-Your wallet needs a DRM3 Pass NFT to stake. Higher tiers = more capacity.
-
-| Tier | Capacity | Cost |
-|------|----------|------|
-| Free | 20 MOR | Free (one per wallet) |
-| Bronze | 200 MOR | 5 MOR |
-| Silver | 1,000 MOR | 20 MOR |
-| Gold | 5,000 MOR | 80 MOR |
-| Diamond | 20,000 MOR | 250 MOR |
-
-Mint passes directly from the Wallet page in your dashboard, or at [nft.drm3.xyz](https://nft.drm3.xyz).
+Your wallet needs a DRM3 Pass NFT to stake. The free Starter pass gives 20 MOR of capacity, and the passes in one wallet stack. DRM3 no longer offers passes (since 2026-12-05). A wallet that holds one keeps it. Pistachio claims the free Starter pass itself with `pistachio claim-pass` (or its setup screen); you pay only Base gas.
 
 ## Support
 
